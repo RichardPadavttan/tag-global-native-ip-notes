@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-25",
+  "service": {
+    "name": "TAG Internet",
+    "protocol": "Shadowsocks",
+    "coverage": {
+      "line_count_at_least": 330,
+      "cold_country_count_at_least": 100,
+      "native_residential_nodes": true
+    },
+    "restrictions": {
+      "allowed_region": "中国大陆",
+      "unavailable_regions": [
+        "海外",
+        "新疆",
+        "港澳台"
+      ],
+      "tiktok_guaranteed": false,
+      "note": "TikTok 可用性不作保证；具体节点会调整，购买前应核对当前节点列表。"
+    }
+  },
+  "calculation_basis": {
+    "currency": "CNY",
+    "effective_cny_per_gb": "按完整计费周期的价格除以该周期总流量",
+    "monthly_equivalent_cny": "周期总价除以计费月数，仅用于价格比较",
+    "special_plan": "Special 的 200GB 为一次性流量，不能当作每月 200GB"
+  },
+  "plans": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "billing_cycle": "quarter",
+      "cycle_months": 3,
+      "price_cny": 185,
+      "monthly_equivalent_cny": 61.67,
+      "volume_gb_per_month": 250,
+      "volume_gb_per_cycle": 750,
+      "reset_mode": "monthly",
+      "effective_cny_per_gb": 0.2467,
+      "devices": 10,
+      "effective_cny_per_device_month": 6.17,
+      "speed_mbps": 500,
+      "comparison_class": "monthly_reset"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "billing_cycle": "month",
+      "cycle_months": 1,
+      "price_cny": 114,
+      "monthly_equivalent_cny": 114.0,
+      "volume_gb_per_month": 500,
+      "volume_gb_per_cycle": 500,
+      "reset_mode": "monthly",
+      "effective_cny_per_gb": 0.228,
+      "devices": null,
+      "effective_cny_per_device_month": null,
+      "speed_mbps": null,
+      "comparison_class": "monthly_reset"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "billing_cycle": "month",
+      "cycle_months": 1,
+      "price_cny": 219,
+      "monthly_equivalent_cny": 219.0,
+      "volume_gb_per_month": 1000,
+      "volume_gb_per_cycle": 1000,
+      "reset_mode": "monthly",
+      "effective_cny_per_gb": 0.219,
+      "devices": null,
+      "effective_cny_per_device_month": null,
+      "speed_mbps": null,
+      "comparison_class": "monthly_reset"
+    },
+    {
+      "id": "special",
+      "name": "Special",
+      "billing_cycle": "year",
+      "cycle_months": 12,
+      "price_cny": 162,
+      "monthly_equivalent_cny": 13.5,
+      "volume_gb_per_month": null,
+      "volume_gb_per_cycle": 200,
+      "reset_mode": "none_one_time",
+      "effective_cny_per_gb": 0.81,
+      "devices": 5,
+      "effective_cny_per_device_month": null,
+      "effective_cny_per_device_year": 32.4,
+      "speed_mbps": 300,
+      "comparison_class": "one_time_volume"
+    },
+    {
+      "id": "team",
+      "name": "Team",
+      "billing_cycle": "month",
+      "cycle_months": 1,
+      "price_cny": 658,
+      "monthly_equivalent_cny": 658.0,
+      "volume_gb_per_month": 3000,
+      "volume_gb_per_cycle": 3000,
+      "reset_mode": "monthly",
+      "effective_cny_per_gb": 0.2193,
+      "devices": 30,
+      "effective_cny_per_device_month": 21.93,
+      "speed_mbps": null,
+      "comparison_class": "monthly_reset"
+    }
+  ],
+  "missing_parameters": {
+    "reset_anchor": null,
+    "silver_devices": null,
+    "silver_speed_mbps": null,
+    "gold_devices": null,
+    "gold_speed_mbps": null,
+    "team_speed_mbps": null
+  }
+}
